@@ -2,6 +2,19 @@
 
 A PX4-native integration of L1 adaptive control for quadrotor disturbance compensation, developed and validated in PX4 SITL with Gazebo.
 
+## Browse the implementation
+
+The repository includes the actual contributed source files, not only documentation:
+
+- [`firmware/src/modules/l1_quad_control/`](firmware/src/modules/l1_quad_control/) — adaptive controller, predictor, envelope, and PX4 integration
+- [`firmware/src/modules/mc_rate_control/`](firmware/src/modules/mc_rate_control/) — validated thrust and moment handoff into PX4 rate control
+- [`firmware/msg/`](firmware/msg/) — L1 correction message definitions
+- [`tools/validation/`](tools/validation/) — SITL configuration and ULog validation tools
+- [`validation/contributed-files.txt`](validation/contributed-files.txt) — every file changed relative to the original PX4 base
+- [`patches/px4-l1-phase2b.patch`](patches/px4-l1-phase2b.patch) — complete project patch
+
+The `firmware/` directory is a focused, browseable snapshot of the files changed by this project. The linked PX4 fork remains the complete buildable firmware tree.
+
 ## Current status
 
 The current validated milestone implements bounded active L1 augmentation for:
@@ -67,6 +80,8 @@ A short SITL demonstration and validation summary will be added here.
 ## Repository structure
 
 ```text
+firmware/     Browseable snapshots of all contributed PX4 source files
+tools/        Validation and SITL setup scripts
 docs/         Architecture and design notes
 validation/   Validated milestone and contribution summaries
 patches/      Complete PX4 project patch

@@ -1,0 +1,5 @@
+menuconfig MODULES_L1_QUAD_CONTROL
+	bool "l1_quad_control"
+	default n
+	---help---
+		Enable the PX4-native L1 quadrotor control development module.

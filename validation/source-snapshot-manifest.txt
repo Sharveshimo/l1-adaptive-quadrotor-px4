@@ -1,0 +1,50 @@
+PX4 base: 6fddba4037
+Validated tag: l1-moment-active-phase2b-validated
+Validated commit: b39894d5e561d28da9349f0a6469bbf894c02ab7
+Browseable source files copied: 33
+Validation/setup tools copied: 6
+
+Generated source directories:
+firmware/boards/px4/sitl/default.px4board
+firmware/msg/CMakeLists.txt
+firmware/msg/L1MomentCorrection.msg
+firmware/msg/L1ThrustCorrection.msg
+firmware/README.md
+firmware/src/modules/l1_quad_control/CMakeLists.txt
+firmware/src/modules/l1_quad_control/GeometricController.cpp
+firmware/src/modules/l1_quad_control/GeometricController.hpp
+firmware/src/modules/l1_quad_control/Kconfig
+firmware/src/modules/l1_quad_control/L1Activation.hpp
+firmware/src/modules/l1_quad_control/L1Adaptive.cpp
+firmware/src/modules/l1_quad_control/L1Adaptive.hpp
+firmware/src/modules/l1_quad_control/L1ComparisonDebug.hpp
+firmware/src/modules/l1_quad_control/L1FlightEnvelope.cpp
+firmware/src/modules/l1_quad_control/L1FlightEnvelope.hpp
+firmware/src/modules/l1_quad_control/L1ProspectiveDebug.hpp
+firmware/src/modules/l1_quad_control/L1QuadControl.cpp
+firmware/src/modules/l1_quad_control/L1QuadControl.hpp
+firmware/src/modules/l1_quad_control/L1ShadowDebug.hpp
+firmware/src/modules/l1_quad_control/LiveShadow.cpp
+firmware/src/modules/l1_quad_control/LiveShadow.hpp
+firmware/src/modules/l1_quad_control/ProspectiveThrustMapper.cpp
+firmware/src/modules/l1_quad_control/ProspectiveThrustMapper.hpp
+firmware/src/modules/l1_quad_control/Px4MotorWrenchBridge.cpp
+firmware/src/modules/l1_quad_control/Px4MotorWrenchBridge.hpp
+firmware/src/modules/mc_rate_control/CMakeLists.txt
+firmware/src/modules/mc_rate_control/L1HandoffDebug.hpp
+firmware/src/modules/mc_rate_control/L1MomentHandoff.cpp
+firmware/src/modules/mc_rate_control/L1MomentHandoffDebug.hpp
+firmware/src/modules/mc_rate_control/L1MomentHandoff.hpp
+firmware/src/modules/mc_rate_control/L1ThrustHandoff.cpp
+firmware/src/modules/mc_rate_control/L1ThrustHandoff.hpp
+firmware/src/modules/mc_rate_control/MulticopterRateControl.cpp
+firmware/src/modules/mc_rate_control/MulticopterRateControl.hpp
+
+Generated tool files:
+tools/validation/analyze_l1_phase2b_centered_payload_edge_corrected_any_log_v2.py
+tools/validation/analyze_l1_phase2b_four_direction_active_any_log_v1.py
+tools/validation/configure_l1_rootfs_multi_instance_logging_fixed_v2.py
+tools/validation/configure_x500_centered_payload_phase2b_fixed_v4.py
+tools/validation/diagnose_l1_phase2b_payload_base_error_any_log_fixed_v1.py
+tools/validation/README.md
+tools/validation/verify_l1_debug_logging_latest_fixed_v2.py

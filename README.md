@@ -46,10 +46,6 @@ This work ports the L1 adaptive estimation and augmentation path into PX4 with a
 
 It does **not yet claim full behavioral equivalence** with the original L1Quad repository. The current implementation retains PX4's existing flight-control stack as the baseline controller. The original project's complete geometric baseline controller, trajectory generator, and circle/figure-eight evaluation suite have not yet been fully reproduced.
 
-The next direction will be selected with input from the research team:
-
-1. Continue the PX4-native augmentation architecture, or
-2. Move toward a more faithful port of the original geometric-controller and trajectory architecture.
 
 ## Code and contribution history
 

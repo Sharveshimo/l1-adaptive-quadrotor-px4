@@ -1,0 +1,13 @@
+Project: L1 Adaptive Quadrotor Control in PX4
+PX4 base: 6fddba4037
+Validated tag: l1-moment-active-phase2b-validated
+
+tag l1-moment-active-phase2b-validated
+Tagger: Sharvesh Bhupathy <Bhusha01@gmail.com>
+
+Validated Phase 2B active bounded roll/pitch L1 moment handoff
+Commit: b39894d5e561d28da9349f0a6469bbf894c02ab7
+Date: 2026-08-01T20:45:22-04:00
+Subject: mc_rate_control: enable bounded L1 roll/pitch moment handoff
+
+9878fe0c293b23de3300a1ff5bad294b8fe94cc8a63ef216328836eab42518cc  patches/px4-l1-phase2b.patch

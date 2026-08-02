@@ -1,0 +1,14 @@
+877f5a0d81 Add PX4-native L1 shadow diagnostic module
+0b34102c4b Add PX4-native L1 kernel self-test
+48bf34f3f8 Add PX4-native geometric controller self-test
+13eb559541 Add gated live PX4 L1 shadow pipeline
+ec1b50d705 Add recordable L1 shadow telemetry
+bf8dd1351b Add motor-input L1 shadow comparison
+300593e875 Add altitude-gated L1 shadow envelope
+c37073f292 Make native L1 shadow paths observer-only
+820aeac4ae Add prospective L1 thrust correction mapping
+1e033c9047 Add disabled typed L1 thrust handoff
+2839456c7c Add L1 handoff lifecycle reset monitoring
+61d13e8671 mc_rate_control: add bounded L1 thrust augmentation
+77ef9c0e84 mc_rate_control: add L1 moment shadow handoff
+b39894d5e5 mc_rate_control: enable bounded L1 roll/pitch moment handoff

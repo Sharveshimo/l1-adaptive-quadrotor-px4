@@ -1,0 +1,17 @@
+# PX4 and simulation logs
+*.ulg
+*.log
+
+# ROS data
+*.bag
+*.bag2
+
+# Generated data
+build/
+results/raw/
+__pycache__/
+*.pyc
+
+# Operating-system files
+.DS_Store
+Thumbs.db
